@@ -3,435 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ayomide Adegoke - AI and Mechatronics Engineer</title>
+    <title>Ayomide Adegoke | AI/ML Engineer</title>
+    <meta name="description" content="Portfolio of Ayomide Adegoke, AI/ML Engineer building machine learning, deep learning, NLP, computer vision, and generative AI applications.">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="site-header" id="site-header">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-group" aria-label="Ayomide Adegoke Home">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="brand-name">Ayomide Adegoke</span>
+                <span class="brand-role">AI/ML Engineer</span>
+            </a>
 
-    <!-- Top Navigation -->
-    <nav id="site-nav">
-        <div class="container nav-inner">
-            <a href="#hero" class="brand">Ayomide<span>.</span></a>
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
 
-            <ul class="nav-links">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#resume">Resume</a></li>
-                <li><a href="#projects">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <div class="nav-contact">
-                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                <span>+234 808 421 4920</span>
-            </div>
-
-            <button id="nav-toggle" aria-label="Toggle navigation">
-                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
             </button>
         </div>
 
-        <div id="mobile-nav">
-            <a href="#hero">Home</a>
-            <a href="#about">About</a>
-            <a href="#resume">Resume</a>
-            <a href="#projects">Portfolio</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
     <main>
-        <!-- Hero -->
-        <section id="hero" class="hero-section">
+        <section class="hero-section">
             <div class="container">
-                <div class="hero-card">
-                    <div class="hero-grid">
-                        <div class="hero-content">
-                            <p class="hero-eyebrow">AI &amp; Mechatronics</p>
-                            <p class="hero-greeting">Hey, I'm Ayomide,</p>
-                            <h1 class="hero-heading">A Machine Learning <em>&amp; AI</em><br>ENGINEER</h1>
-                            <p class="hero-desc">I turn data into intelligent, real-world systems&mdash;from multilingual NLP models to real-time embedded computer vision.</p>
-                            <div class="btn-row">
-                                <a href="#contact" class="btn-pill filled">Contact Me
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                                </a>
-                                <a href="#projects" class="btn-pill">View Portfolio</a>
-                            </div>
-                            <div class="hero-socials">
-                                <a href="https://github.com/ayomide-100" target="_blank" class="icon-btn" aria-label="GitHub">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></svg>
-                                </a>
-                                <a href="https://www.linkedin.com/in/ayomide-adegoke-a1a35a299/" target="_blank" class="icon-btn" aria-label="LinkedIn">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4v1.5A5 5 0 0 1 16 8z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                                </a>
-                                <a href="mailto:aadegoke100@gmail.com" class="icon-btn" aria-label="Email">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="m22 6-10 7L2 6"></path></svg>
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="hero-photo-wrap">
-                            <img src="images/profile.jpeg" alt="Ayomide Adegoke" class="hero-photo">
-                        </div>
-
-                        <div class="hero-stats">
-                            <div class="hero-stat">
-                                <h3>3+</h3>
-                                <p>Years Experience</p>
-                            </div>
-                            <div class="hero-stat">
-                                <h3>3</h3>
-                                <p>Organizations</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About -->
-        <section id="about" class="about-section">
-            <div class="container about-grid">
-                <div class="about-text reveal">
-                    <p class="section-tag">About Me</p>
-                    <h2 class="section-title">Turning data into intelligent, real-world systems</h2>
-                    <a href="mailto:aadegoke100@gmail.com" class="about-email">aadegoke100@gmail.com</a>
-                    <p>As a Machine Learning Engineer with hands-on experience, I am eager to support your team in developing data-driven solutions. I've contributed to projects involving data preprocessing, model training, model evaluation, and deployment.</p>
-                    <p>I'm ready to help build intelligent, high-impact features while continuously improving model performance through analytical experimentation and documentation. Most recently, I've been building a machine translation model for local Nigerian languages, and integrating machine learning with embedded hardware for real-time AI-driven systems.</p>
-                    <div class="about-meta">
-                        <div>
-                            <h4>Based In</h4>
-                            <p>Lagos, Nigeria</p>
-                        </div>
-                        <div>
-                            <h4>Focus</h4>
-                            <p>AI &amp; Robotics</p>
-                        </div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+234 808 421 4920</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Resume dashboard: skills / experience / education / hobbies -->
-        <section id="resume" class="resume-section">
-            <div class="container">
-                <p class="section-tag centered">Resume</p>
-                <h2 class="section-title centered">Skills, Experience &amp; Education</h2>
-
-                <div class="resume-grid">
-                    <!-- Column 1: Skills -->
-                    <div>
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Languages</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Python</span>
-                                <span class="tag-pill">C / C++</span>
-                            </div>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">AI / ML</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Machine Learning</span>
-                                <span class="tag-pill">Deep Learning</span>
-                                <span class="tag-pill">NLP</span>
-                                <span class="tag-pill">Computer Vision</span>
-                                <span class="tag-pill">PyTorch</span>
-                                <span class="tag-pill">Scikit-learn</span>
-                                <span class="tag-pill">XGBoost</span>
-                                <span class="tag-pill">OpenCV</span>
-                                <span class="tag-pill">YOLO</span>
-                                <span class="tag-pill">Model Training &amp; Evaluation</span>
-                                <span class="tag-pill">AI Agents</span>
-                                <span class="tag-pill">Hyperparameter Tuning</span>
-                            </div>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Data Processing</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Data Cleaning</span>
-                                <span class="tag-pill">Feature Engineering</span>
-                                <span class="tag-pill">EDA</span>
-                                <span class="tag-pill">Data Visualization</span>
-                                <span class="tag-pill">TF-IDF</span>
-                                <span class="tag-pill">Count Vectorization</span>
-                            </div>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Backend &amp; Deployment</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Flask</span>
-                                <span class="tag-pill">Streamlit</span>
-                                <span class="tag-pill">REST APIs</span>
-                                <span class="tag-pill">Model Deployment</span>
-                            </div>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Embedded Systems</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Arduino</span>
-                                <span class="tag-pill">Robotics</span>
-                                <span class="tag-pill">Sensor Integration</span>
-                                <span class="tag-pill">Embedded AI</span>
-                                <span class="tag-pill">Hardware-Software Integration</span>
-                                <span class="tag-pill">Automation</span>
-                            </div>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Tools</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Git</span>
-                                <span class="tag-pill">GitHub</span>
-                            </div>
-                        </div>
+                <div class="hero-grid">
+                    <div class="hero-portrait-wrap reveal">
+                        <img src="images/profile.jpeg" alt="Ayomide Adegoke portrait" class="hero-portrait">
                     </div>
 
-                    <!-- Column 2: Experience + Education -->
-                    <div>
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Experience</h3>
-                            <div class="timeline">
-                                <div class="timeline-item">
-                                    <div class="timeline-icon">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-                                    </div>
-                                    <h4>Machine Learning Engineer at Dala Innovation</h4>
-                                    <p class="role-meta">Lagos, Nigeria &middot; Jul 2025 &ndash; Present</p>
-                                    <ul>
-                                        <li>Developed and trained a machine translation model targeting local Nigerian languages, using complex model architectures and custom PyTorch training/evaluation scripts.</li>
-                                        <li>Analyzed and cleaned complex datasets for model training.</li>
-                                        <li>Documented data pipelines, architectures, and performance metrics.</li>
-                                    </ul>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-icon">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"></path><rect x="4" y="8" width="16" height="12" rx="2"></rect><path d="M2 14h2M20 14h2M9 13v2M15 13v2"></path></svg>
-                                    </div>
-                                    <h4>AI and Robotics Intern at National Information Technology Development Agency</h4>
-                                    <p class="role-meta">Abuja, Nigeria &middot; Jan 2024 &ndash; May 2025</p>
-                                    <ul>
-                                        <li>Integrated machine learning models with embedded hardware and software components to deliver responsive, real-time AI-driven systems.</li>
-                                        <li>Applied Python, OpenCV, YOLO, XGBoost, computer vision, and embedded systems to solve practical automation and intelligent sensing problems.</li>
-                                    </ul>
-                                </div>
-                                <div class="timeline-item">
-                                    <div class="timeline-icon">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
-                                    </div>
-                                    <h4>Robotics Intern at Coderina EdTech Foundation</h4>
-                                    <p class="role-meta">Abuja, Nigeria &middot; Aug 2024 &ndash; Oct 2024</p>
-                                    <ul>
-                                        <li>Worked on the Surveillance Robot project, contributing to its design, production, and management.</li>
-                                        <li>Developed an Automatic Dustbin, integrating sensors and embedded systems for hands-free operation.</li>
-                                        <li>Assisted in the design and integration of embedded systems for robotic applications.</li>
-                                        <li>Collaborated with a team to develop innovative solutions for real-world automation challenges.</li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="hero-content">
+                        <h1 class="hero-title reveal hero-stagger-1">Hello</h1>
+                        <h2 class="hero-subtitle reveal hero-stagger-2">A Bit About Me</h2>
+                        <p class="hero-bio reveal hero-stagger-2">
+                            I'm an AI/ML Engineer building end-to-end machine learning, deep learning, NLP, computer vision,
+                            and generative AI systems&mdash;from fine-tuning multilingual models with PyTorch to deploying
+                            LLM agents, RAG workflows, and FastAPI services.
+                        </p>
 
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Education</h3>
-                            <div class="education-item">
-                                <h4>B.Eng. Mechatronics Engineering</h4>
-                                <p>Air Force Institute of Technology, Kaduna, Nigeria</p>
-                            </div>
+                        <div class="hero-circles reveal hero-stagger-3">
+                            <a href="resume.html" class="circle-cta circle-resume">Resume</a>
+                            <a href="projects.html" class="circle-cta circle-projects">Projects</a>
+                            <a href="contact.html" class="circle-cta circle-contact">Contact</a>
                         </div>
                     </div>
-
-                    <!-- Column 3: What I can do / focus areas / hobbies -->
-                    <div>
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">What Can I Do?</h3>
-                            <ul class="check-list">
-                                <li>Machine translation &amp; multilingual NLP</li>
-                                <li>Computer vision &amp; embedded AI integration</li>
-                                <li>End-to-end ML pipeline development &amp; deployment</li>
-                                <li>Data preprocessing &amp; model evaluation</li>
-                            </ul>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Focus Areas</h3>
-                            <div class="tag-list">
-                                <span class="tag-pill">Machine Translation</span>
-                                <span class="tag-pill">Computer Vision</span>
-                                <span class="tag-pill">Embedded AI</span>
-                                <span class="tag-pill">AI Agents</span>
-                            </div>
-                        </div>
-
-                        <div class="resume-block reveal">
-                            <h3 class="resume-heading">Hobbies &amp; Interests</h3>
-                            <div class="hobby-grid">
-                                <div class="hobby-card">
-                                    <div class="hobby-icon">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14 14 0 0 1 0 20M12 2a14 14 0 0 0 0 20M2 12h20M3.5 7.5h17M3.5 16.5h17"></path></svg>
-                                    </div>
-                                    <span>Basketball</span>
-                                </div>
-                                <div class="hobby-card">
-                                    <div class="hobby-icon">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
-                                    </div>
-                                    <span>Reading</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Vision -->
-        <section id="vision" class="vision-section">
-            <div class="container">
-                <p class="section-tag centered">Vision</p>
-                <p class="vision-quote">To be at the forefront of innovation in <span>AI and Mechatronics</span>, developing intelligent robotic systems that address real-world challenges in sustainable energy, advanced manufacturing, and healthcare.</p>
-            </div>
-        </section>
-
-        <!-- Projects -->
-        <section id="projects" class="projects-section">
-            <div class="container">
-                <p class="section-tag centered">Portfolio</p>
-                <h2 class="section-title centered">Featured Projects</h2>
-
-                <p class="project-group-title">Project Experience</p>
-                <div class="project-grid">
-                    <div class="project-item reveal">
-                        <p class="project-number">01</p>
-                        <h3>Igala Text-to-Text Language Translation</h3>
-                        <p class="project-meta">Dala Innovation &middot; Jan 2026 &ndash; May 2026</p>
-                        <p>Fine-tuned an AfriMBART (mBART) model for English&ndash;Igala machine translation, extending the tokenizer with a custom Igala language token and deploying the model on Hugging Face. Built an end-to-end PyTorch/Transformers training pipeline and optimized GPU memory via dynamic padding, gradient checkpointing, and gradient accumulation to train on limited hardware.</p>
-                        <a href="#" target="_blank">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">02</p>
-                        <h3>Emotion-Based Lighting System</h3>
-                        <p class="project-meta">National Information Technology Development Agency</p>
-                        <p>Designed an embedded computer vision system for real-time facial expression recognition, automatically adjusting ambient lighting with multi-coloured LEDs to simulate mood-responsive environments.</p>
-                        <a href="https://github.com/ayomide-100/emotion-detection-with-arduino" target="_blank" rel="noopener noreferrer">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">03</p>
-                        <h3>Spam Message Classifier</h3>
-                        <p class="project-meta">National Information Technology Development Agency &middot; May 2025 &ndash; Jun 2025</p>
-                        <p>Trained a Naive Bayes model with Count Vectorization to classify SMS messages as spam or not spam, reaching 97.93% accuracy, and shipped it as a Flask app with an HTML/CSS front end.</p>
-                        <a href="https://github.com/ayomide-100/spam-detection-naive-bayes" target="_blank" rel="noopener noreferrer">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">04</p>
-                        <h3>Surveillance Robot</h3>
-                        <p class="project-meta">Coderina EdTech Foundation &middot; Aug 2024 &ndash; Oct 2025</p>
-                        <p>Designed and managed development of a surveillance robot for real-time land surveying, audio/video capture, and object identification, integrating embedded systems and control mechanisms to optimize functionality.</p>
-                        <a href="#" target="_blank">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">05</p>
-                        <h3>Automated Waste Bin</h3>
-                        <p class="project-meta">Coderina EdTech Foundation &middot; Aug 2024 &ndash; Oct 2025</p>
-                        <p>Built a sensor-based automated waste bin for hands-free operation, focusing on hardware integration and programming to enhance user experience.</p>
-                        <a href="#" target="_blank">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                </div>
-
-                <p class="project-group-title">Personal Projects</p>
-                <div class="project-grid">
-                    <div class="project-item reveal">
-                        <p class="project-number">01</p>
-                        <h3>Resume Screening</h3>
-                        <p class="project-meta">Jun 2025 &ndash; Jul 2025</p>
-                        <p>Built ML models to classify resumes into job categories via a full scikit-learn pipeline (TF-IDF, custom transformers, target encoding). Tuned Logistic Regression and XGBoost with GridSearchCV, reaching 99% validation accuracy.</p>
-                        <a href="https://github.com/ayomide-100/resume-ai" target="_blank" rel="noopener noreferrer">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">02</p>
-                        <h3>Instagram Reach Analysis &amp; Engagement Prediction</h3>
-                        <p class="project-meta">Jan 2025 &ndash; Feb 2025</p>
-                        <p>Analyzed Instagram data to uncover engagement trends and reach drivers, using data visualization for insight and a Passive Aggressive Regressor plus Random Forest Regressor for prediction.</p>
-                        <a href="https://github.com/ayomide-100/instagram-reach-analysis" target="_blank" rel="noopener noreferrer">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">03</p>
-                        <h3>Medical Image Agent</h3>
-                        <p>AI-powered medical imaging application analyzing X-ray, MRI, CT, and ultrasound images with Google Gemini. Built with Streamlit and the Agno framework, generating structured diagnostic reports enriched via DuckDuckGo literature retrieval, with Pillow-based image preprocessing.</p>
-                        <a href="https://github.com/ayomide-100/medical-ai-agent" target="_blank" rel="noopener noreferrer">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                    <div class="project-item reveal">
-                        <p class="project-number">04</p>
-                        <h3>Automated YouTube Content Generation</h3>
-                        <p>End-to-end automated pipeline for generating and publishing YouTube content.</p>
-                        <a href="#" target="_blank">View Project
-                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <p class="section-tag centered">Get In Touch</p>
-                <h2 class="section-title centered">I'm always open to new opportunities</h2>
-                <div class="contact-details">
-                    <div>
-                        <h4>Email</h4>
-                        <p>aadegoke100@gmail.com</p>
-                    </div>
-                    <div>
-                        <h4>Phone</h4>
-                        <p>+234 808 421 4920</p>
-                    </div>
-                    <div>
-                        <h4>Location</h4>
-                        <p>Lagos, Nigeria</p>
-                    </div>
-                </div>
-                <div class="hero-socials">
-                    <a href="https://github.com/ayomide-100" target="_blank" class="icon-btn" aria-label="GitHub">
-                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"></path></svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/ayomide-adegoke-a1a35a299/" target="_blank" class="icon-btn" aria-label="LinkedIn">
-                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4v1.5A5 5 0 0 1 16 8z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                    </a>
-                    <a href="mailto:aadegoke100@gmail.com" class="icon-btn" aria-label="Email">
-                        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="m22 6-10 7L2 6"></path></svg>
-                    </a>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Ayomide Adegoke. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-block">
+                <h4>Email</h4>
+                <a href="mailto:aadegoke100@gmail.com">aadegoke100@gmail.com</a>
+            </div>
+
+            <div class="footer-block">
+                <h4>Connect</h4>
+                <a href="https://www.linkedin.com/in/ayomide-adegoke-a1a35a299/" target="_blank" rel="noopener noreferrer" class="footer-linkedin" aria-label="LinkedIn profile">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <p class="footer-copyright">&copy; 2026 By Ayomide Adegoke.</p>
         </div>
     </footer>
 

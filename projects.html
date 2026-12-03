@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ayomide Adegoke</title>
+    <meta name="description" content="Selected AI, Machine Learning, NLP, and LLM engineering projects by Ayomide Adegoke.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-group" aria-label="Ayomide Adegoke Home">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="brand-name">Ayomide Adegoke</span>
+                <span class="brand-role">AI/ML Engineer</span>
+            </a>
+
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="projects.html" class="active" aria-current="page">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="container-narrow">
+                <div class="page-header-row reveal">
+                    <h1 class="page-title">Projects</h1>
+
+                    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="agents">LLM &amp; Agents</button>
+                        <button type="button" class="filter-btn" data-filter="nlp">NLP</button>
+                        <button type="button" class="filter-btn" data-filter="ml">ML &amp; Research</button>
+                    </div>
+                </div>
+
+                <div class="projects-list">
+                    <!-- 01. YouTube Video Summariser (GitHub: ayomide-100/yt) -->
+                    <article class="project-row reveal" data-category="agents">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge red">LLM &amp; FastAPI App</span>
+                                <span>Sep 2026 &ndash; Oct 2026</span>
+                            </div>
+                            <h2>YouTube Video Summariser</h2>
+                            <p>
+                                Built and deployed a full-stack YouTube video summariser powered by FastAPI and Google Gemini
+                                (<code>google-genai</code>). Automatically parses standard, short, or embed YouTube URLs,
+                                extracts video transcripts via <code>youtube-transcript-api</code>, and generates structured
+                                AI study notes through a responsive web UI and REST API (<code>/api/summarize</code>) hosted on Vercel.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">FastAPI</span>
+                                <span class="skill-tag">Google Gemini</span>
+                                <span class="skill-tag">youtube-transcript-api</span>
+                                <span class="skill-tag">Vercel</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://yt-jtl3.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link primary">
+                                    <span>Live Demo</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                                <a href="https://github.com/ayomide-100/yt" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">yt-jtl3.vercel.app</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>POST /api/summarize</strong><br>
+                                        <span>URL &rarr; Video ID &rarr; Transcript</span>
+                                    </div>
+                                    <span class="preview-metric-pill red">FastAPI</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Structured AI Notes</strong><br>
+                                        <span>Gemini prompt synthesis</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">Live App</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; FastAPI &middot; JavaScript</span>
+                                <span>CLI + Web API</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 02. Scholarship Research AI Agent -->
+                    <article class="project-row reveal" data-category="agents">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge amber">Multi-Agent Workflow</span>
+                                <span>Oct 2026</span>
+                            </div>
+                            <h2>Scholarship Research AI Agent</h2>
+                            <p>
+                                Developing an AI-powered workflow designed to streamline scholarship discovery and
+                                application management. Engineered three specialized task-execution agents powered by
+                                Gemini and LangChain, backed by structured Supabase storage and automated document-writing pipelines.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">Gemini</span>
+                                <span class="skill-tag">LangChain</span>
+                                <span class="skill-tag">Supabase</span>
+                                <span class="skill-tag">Multi-Agent Systems</span>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Agent Pipeline</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>3 Specialized Agents</strong><br>
+                                        <span>Research &middot; Structuring &middot; Writing</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">LangChain</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Structured Storage</strong><br>
+                                        <span>Automated application tracking</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">Supabase</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Gemini &middot; LangChain &middot; Supabase</span>
+                                <span>Document Automation</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 03. Phase-Field Time-Integrator Benchmark -->
+                    <article class="project-row reveal" data-category="ml">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge cyan">AI Research</span>
+                                <span>Oct 2026</span>
+                            </div>
+                            <h2>Phase-Field Time-Integrator Benchmark</h2>
+                            <p>
+                                Benchmarked explicit Euler against a semi-implicit spectral scheme on a Cahn-Hilliard
+                                phase-separation simulation using Python and JAX across 23 time-step settings. Built a
+                                reproducible, unit-tested pipeline with automated plots and tables, demonstrating that larger
+                                stable steps do not automatically yield lower cost at equal accuracy.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">JAX</span>
+                                <span class="skill-tag">Spectral Methods</span>
+                                <span class="skill-tag">Unit Testing</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/phase_field_models" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Scientific Computing</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Cahn-Hilliard Simulation</strong><br>
+                                        <span>Explicit Euler vs. Semi-Implicit</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">23 Steps</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Reproducible Benchmark</strong><br>
+                                        <span>Stability, accuracy &amp; runtime</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">JAX</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; JAX &middot; Automated Plots</span>
+                                <span>Verified Suite</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 04. Igala Text-to-Text Language Translation -->
+                    <article class="project-row reveal" data-category="nlp">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge amber">Dala Innovation</span>
+                                <span>Jan 2026 &ndash; May 2026</span>
+                            </div>
+                            <h2>Igala Text-to-Text Language Translation</h2>
+                            <p>
+                                Fine-tuned an AfriMBART (mBART) transformer model for English&ndash;Igala machine
+                                translation, extending the tokenizer with a custom Igala language token for low-resource
+                                support. Built an end-to-end PyTorch and Hugging Face Transformers training pipeline with
+                                dynamic padding, truncation, gradient checkpointing, and gradient accumulation, deployed on Hugging Face.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">PyTorch</span>
+                                <span class="skill-tag">Hugging Face</span>
+                                <span class="skill-tag">AfriMBART</span>
+                                <span class="skill-tag">CUDA Optimization</span>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Machine Translation</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>English &harr; Igala</strong><br>
+                                        <span>Custom tokenizer language token</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">mBART</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>GPU Memory Pipeline</strong><br>
+                                        <span>Checkpointing &amp; dynamic padding</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">HF Hub</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>PyTorch &middot; Transformers &middot; Seq2Seq</span>
+                                <span>Low-Resource NLP</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 05. Medical Image Agent -->
+                    <article class="project-row reveal" data-category="agents">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge red">Multimodal AI</span>
+                                <span>Nov 2025 &ndash; Dec 2025</span>
+                            </div>
+                            <h2>Medical Image Agent</h2>
+                            <p>
+                                Built an AI-powered multimodal application for analysing X-ray images using Streamlit and
+                                the Agno agent framework. Generates structured clinical outputs augmented with retrieved
+                                medical literature and integrates Pillow-based image preprocessing into the inference pipeline.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">Streamlit</span>
+                                <span class="skill-tag">Agno Framework</span>
+                                <span class="skill-tag">Pillow</span>
+                                <span class="skill-tag">RAG</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/medical-ai-agent" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Multimodal Agent</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>X-Ray Image Analysis</strong><br>
+                                        <span>Pillow preprocessing + Agno agent</span>
+                                    </div>
+                                    <span class="preview-metric-pill red">Vision</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Literature Retrieval</strong><br>
+                                        <span>Grounded structured reporting</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">Streamlit</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; Agno &middot; Pillow</span>
+                                <span>Diagnostic Assistant</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 06. Resume Screening System -->
+                    <article class="project-row reveal" data-category="nlp ml">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge cyan">NITDA</span>
+                                <span>Jun 2025 &ndash; Jul 2025</span>
+                            </div>
+                            <h2>Resume Screening System</h2>
+                            <p>
+                                Engineered an automated ML system for classifying resumes across job domains such as
+                                Data Science, HR, and Sales. Built a custom Scikit-learn pipeline combining text
+                                preprocessing, TF-IDF vectorization, feature engineering, scaling, and target encoding,
+                                tuning Logistic Regression and XGBoost with <code>GridSearchCV</code> to achieve 99% validation accuracy.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">Scikit-learn</span>
+                                <span class="skill-tag">XGBoost</span>
+                                <span class="skill-tag">TF-IDF</span>
+                                <span class="skill-tag">GridSearchCV</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/resume-ai" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Classification Pipeline</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Custom Sklearn Pipeline</strong><br>
+                                        <span>TF-IDF + custom feature transforms</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">99% Acc.</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Model Optimization</strong><br>
+                                        <span>Logistic Regression &amp; XGBoost</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">GridSearch</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; Scikit-learn &middot; XGBoost</span>
+                                <span>Automated Screening</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 07. Notely - Spotify Podcast Note Taking App -->
+                    <article class="project-row reveal" data-category="agents">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge amber">Backend &amp; Audio AI</span>
+                                <span>Jul 2025 &ndash; Aug 2025</span>
+                            </div>
+                            <h2>Notely &ndash; Spotify Podcast Note Taking App</h2>
+                            <p>
+                                Designed and built the AI backend for a mobile application enabling listeners to capture
+                                instant notes from Spotify podcasts. Implemented Spotify OAuth authentication and playback
+                                tracking to identify the active episode, extract the preceding 10-second audio segment,
+                                and transcribe it into timestamped text notes via an AI transcription API.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">Spotify OAuth</span>
+                                <span class="skill-tag">Audio Extraction</span>
+                                <span class="skill-tag">AI Transcription</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/notely-backend" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Audio AI Backend</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Spotify Playback Sync</strong><br>
+                                        <span>OAuth + real-time position lookup</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">OAuth 2.0</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>10s Audio Clip &rarr; Note</strong><br>
+                                        <span>Timestamped AI transcription</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">API</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; Spotify API &middot; Transcription</span>
+                                <span>Mobile Backend</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <hr class="section-divider">
+
+                <div class="reveal">
+                    <h2 class="secondary-projects-title">Additional Embedded &amp; ML Repositories</h2>
+                    <div class="mini-projects-grid">
+                        <article class="mini-project-card glass-panel">
+                            <div>
+                                <h3>Emotion-Based Lighting System</h3>
+                                <p>Real-time facial expression recognition driving multi-coloured Arduino LEDs for mood-responsive ambient lighting.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/emotion-detection-with-arduino" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="mini-project-card glass-panel">
+                            <div>
+                                <h3>Spam Message Classifier</h3>
+                                <p>Naive Bayes SMS classifier with Count Vectorization reaching 97.93% accuracy, served via a Flask web interface.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/spam-detection-naive-bayes" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="mini-project-card glass-panel">
+                            <div>
+                                <h3>Instagram Reach Prediction</h3>
+                                <p>Exploratory reach analysis and engagement forecasting using Passive Aggressive and Random Forest Regressors.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ayomide-100/instagram-reach-analysis" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <span>GitHub</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-block">
+                <h4>Email</h4>
+                <a href="mailto:aadegoke100@gmail.com">aadegoke100@gmail.com</a>
+            </div>
+
+            <div class="footer-block">
+                <h4>Connect</h4>
+                <a href="https://www.linkedin.com/in/ayomide-adegoke-a1a35a299/" target="_blank" rel="noopener noreferrer" class="footer-linkedin" aria-label="LinkedIn profile">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <p class="footer-copyright">&copy; 2026 By Ayomide Adegoke.</p>
+        </div>
+    </footer>
+
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

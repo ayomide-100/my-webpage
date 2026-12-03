@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Ayomide Adegoke</title>
+    <meta name="description" content="Get in touch with Ayomide Adegoke for AI/ML Engineering roles, research, and collaboration.">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <div class="nav-inner">
+            <a href="index.html" class="brand-group" aria-label="Ayomide Adegoke Home">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span class="brand-name">Ayomide Adegoke</span>
+                <span class="brand-role">AI/ML Engineer</span>
+            </a>
+
+            <nav aria-label="Primary navigation">
+                <ul class="nav-links">
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="resume.html">Resume</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="container-narrow">
+                <div class="contact-grid">
+                    <div class="reveal">
+                        <h1 class="page-title">Contact</h1>
+                        <p class="contact-lead">Looking forward to hearing from you</p>
+
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <h3>Email</h3>
+                                <div class="contact-info-row">
+                                    <a href="mailto:aadegoke100@gmail.com">aadegoke100@gmail.com</a>
+                                    <button type="button" class="copy-btn" data-copy="aadegoke100@gmail.com">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <h3>LinkedIn</h3>
+                                <a href="https://www.linkedin.com/in/ayomide-adegoke-a1a35a299/" target="_blank" rel="noopener noreferrer">
+                                    linkedin.com/in/ayomide-adegoke-a1a35a299 &nearr;
+                                </a>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <h3>Phone</h3>
+                                <span>+234 808 421 4920</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form glass-panel reveal" id="contact-form" novalidate>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="first-name">First Name *</label>
+                                <input type="text" id="first-name" name="firstName" required autocomplete="given-name">
+                            </div>
+
+                            <div class="form-field">
+                                <label for="last-name">Last Name *</label>
+                                <input type="text" id="last-name" name="lastName" required autocomplete="family-name">
+                            </div>
+
+                            <div class="form-field">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                            </div>
+
+                            <div class="form-field">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject">
+                            </div>
+
+                            <div class="form-field full">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-pill">Submit</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-block">
+                <h4>Email</h4>
+                <a href="mailto:aadegoke100@gmail.com">aadegoke100@gmail.com</a>
+            </div>
+
+            <div class="footer-block">
+                <h4>Connect</h4>
+                <a href="https://www.linkedin.com/in/ayomide-adegoke-a1a35a299/" target="_blank" rel="noopener noreferrer" class="footer-linkedin" aria-label="LinkedIn profile">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <p class="footer-copyright">&copy; 2026 By Ayomide Adegoke.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
