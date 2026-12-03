@@ -1127,12 +1127,27 @@ main {
     box-shadow: 0 12px 24px rgba(238, 163, 2, 0.3);
 }
 
+.submit-pill:disabled {
+    opacity: 0.65;
+    cursor: wait;
+    transform: none;
+    box-shadow: none;
+}
+
 .form-status {
     margin-top: 14px;
     font-size: 0.92rem;
     font-weight: 500;
     color: var(--text-primary);
     min-height: 1.4em;
+}
+
+.form-status.is-success {
+    color: #0F6A4A;
+}
+
+.form-status.is-error {
+    color: #B42318;
 }
 
 /* ==========================================================================

@@ -50,72 +50,12 @@
                         <button type="button" class="filter-btn active" data-filter="all">All</button>
                         <button type="button" class="filter-btn" data-filter="agents">LLM &amp; Agents</button>
                         <button type="button" class="filter-btn" data-filter="nlp">NLP</button>
-                        <button type="button" class="filter-btn" data-filter="ml">ML &amp; Research</button>
+                        <button type="button" class="filter-btn" data-filter="ml">ML, Vision &amp; Research</button>
                     </div>
                 </div>
 
                 <div class="projects-list">
-                    <!-- 01. YouTube Video Summariser (GitHub: ayomide-100/yt) -->
-                    <article class="project-row reveal" data-category="agents">
-                        <div class="project-info">
-                            <div class="project-meta">
-                                <span class="project-badge red">LLM &amp; FastAPI App</span>
-                                <span>Sep 2026 &ndash; Oct 2026</span>
-                            </div>
-                            <h2>YouTube Video Summariser</h2>
-                            <p>
-                                Built and deployed a full-stack YouTube video summariser powered by FastAPI and Google Gemini
-                                (<code>google-genai</code>). Automatically parses standard, short, or embed YouTube URLs,
-                                extracts video transcripts via <code>youtube-transcript-api</code>, and generates structured
-                                AI study notes through a responsive web UI and REST API (<code>/api/summarize</code>) hosted on Vercel.
-                            </p>
-                            <div class="project-tech">
-                                <span class="skill-tag">FastAPI</span>
-                                <span class="skill-tag">Google Gemini</span>
-                                <span class="skill-tag">youtube-transcript-api</span>
-                                <span class="skill-tag">Vercel</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://yt-jtl3.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link primary">
-                                    <span>Live Demo</span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                                </a>
-                                <a href="https://github.com/ayomide-100/yt" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    <span>GitHub</span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="project-preview" aria-hidden="true">
-                            <div class="preview-topbar">
-                                <div class="preview-dots"><span></span><span></span><span></span></div>
-                                <span class="preview-label">yt-jtl3.vercel.app</span>
-                            </div>
-                            <div class="preview-visual">
-                                <div class="preview-card-strip">
-                                    <div>
-                                        <strong>POST /api/summarize</strong><br>
-                                        <span>URL &rarr; Video ID &rarr; Transcript</span>
-                                    </div>
-                                    <span class="preview-metric-pill red">FastAPI</span>
-                                </div>
-                                <div class="preview-card-strip">
-                                    <div>
-                                        <strong>Structured AI Notes</strong><br>
-                                        <span>Gemini prompt synthesis</span>
-                                    </div>
-                                    <span class="preview-metric-pill amber">Live App</span>
-                                </div>
-                            </div>
-                            <div class="preview-footer-bar">
-                                <span>Python &middot; FastAPI &middot; JavaScript</span>
-                                <span>CLI + Web API</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 02. Scholarship Research AI Agent -->
+                    <!-- 01. Scholarship Research AI Agent -->
                     <article class="project-row reveal" data-category="agents">
                         <div class="project-info">
                             <div class="project-meta">
@@ -436,17 +376,25 @@
                             </div>
                         </div>
                     </article>
-                </div>
 
-                <hr class="section-divider">
-
-                <div class="reveal">
-                    <h2 class="secondary-projects-title">Additional Embedded &amp; ML Repositories</h2>
-                    <div class="mini-projects-grid">
-                        <article class="mini-project-card glass-panel">
-                            <div>
-                                <h3>Emotion-Based Lighting System</h3>
-                                <p>Real-time facial expression recognition driving multi-coloured Arduino LEDs for mood-responsive ambient lighting.</p>
+                    <!-- 07. Emotion-Based Lighting System -->
+                    <article class="project-row reveal" data-category="ml">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge cyan">NITDA &middot; Embedded CV</span>
+                                <span>2025</span>
+                            </div>
+                            <h2>Emotion-Based Lighting System</h2>
+                            <p>
+                                Designed an embedded computer vision system for real-time facial expression recognition,
+                                automatically adjusting ambient lighting with multi-coloured Arduino LEDs to simulate
+                                mood-responsive environments.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">OpenCV</span>
+                                <span class="skill-tag">Computer Vision</span>
+                                <span class="skill-tag">Arduino</span>
                             </div>
                             <div class="project-links">
                                 <a href="https://github.com/ayomide-100/emotion-detection-with-arduino" target="_blank" rel="noopener noreferrer" class="project-link">
@@ -454,34 +402,95 @@
                                     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
                                 </a>
                             </div>
-                        </article>
+                        </div>
 
-                        <article class="mini-project-card glass-panel">
-                            <div>
-                                <h3>Spam Message Classifier</h3>
-                                <p>Naive Bayes SMS classifier with Count Vectorization reaching 97.93% accuracy, served via a Flask web interface.</p>
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">Embedded Vision</span>
+                            </div>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Facial Expression Model</strong><br>
+                                        <span>Real-time camera inference</span>
+                                    </div>
+                                    <span class="preview-metric-pill cyan">OpenCV</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Mood-Responsive LEDs</strong><br>
+                                        <span>Serial control to Arduino</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">Hardware</span>
+                                </div>
+                            </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; OpenCV &middot; Arduino</span>
+                                <span>Real-Time IoT</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 08. YouTube Video Summariser (GitHub: ayomide-100/yt) -->
+                    <article class="project-row reveal" data-category="agents">
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-badge red">LLM &amp; FastAPI App</span>
+                                <span>Sep 2026 &ndash; Oct 2026</span>
+                            </div>
+                            <h2>YouTube Video Summariser</h2>
+                            <p>
+                                Built and deployed a full-stack YouTube video summariser powered by FastAPI and Google Gemini
+                                (<code>google-genai</code>). Automatically parses standard, short, or embed YouTube URLs,
+                                extracts video transcripts via <code>youtube-transcript-api</code>, and generates structured
+                                AI study notes through a responsive web UI and REST API (<code>/api/summarize</code>) hosted on Vercel.
+                            </p>
+                            <div class="project-tech">
+                                <span class="skill-tag">FastAPI</span>
+                                <span class="skill-tag">Google Gemini</span>
+                                <span class="skill-tag">youtube-transcript-api</span>
+                                <span class="skill-tag">Vercel</span>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/ayomide-100/spam-detection-naive-bayes" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <a href="https://yt-jtl3.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link primary">
+                                    <span>Live Demo</span>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+                                </a>
+                                <a href="https://github.com/ayomide-100/yt" target="_blank" rel="noopener noreferrer" class="project-link">
                                     <span>GitHub</span>
                                     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
                                 </a>
                             </div>
-                        </article>
+                        </div>
 
-                        <article class="mini-project-card glass-panel">
-                            <div>
-                                <h3>Instagram Reach Prediction</h3>
-                                <p>Exploratory reach analysis and engagement forecasting using Passive Aggressive and Random Forest Regressors.</p>
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-topbar">
+                                <div class="preview-dots"><span></span><span></span><span></span></div>
+                                <span class="preview-label">yt-jtl3.vercel.app</span>
                             </div>
-                            <div class="project-links">
-                                <a href="https://github.com/ayomide-100/instagram-reach-analysis" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    <span>GitHub</span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
-                                </a>
+                            <div class="preview-visual">
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>POST /api/summarize</strong><br>
+                                        <span>URL &rarr; Video ID &rarr; Transcript</span>
+                                    </div>
+                                    <span class="preview-metric-pill red">FastAPI</span>
+                                </div>
+                                <div class="preview-card-strip">
+                                    <div>
+                                        <strong>Structured AI Notes</strong><br>
+                                        <span>Gemini prompt synthesis</span>
+                                    </div>
+                                    <span class="preview-metric-pill amber">Live App</span>
+                                </div>
                             </div>
-                        </article>
-                    </div>
+                            <div class="preview-footer-bar">
+                                <span>Python &middot; FastAPI &middot; JavaScript</span>
+                                <span>CLI + Web API</span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
